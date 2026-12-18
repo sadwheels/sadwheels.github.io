@@ -1,0 +1,85 @@
+/* 1. General page styling: warm cream parchment background + dark espresso text */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #2c1e16;
+  background-color: #f7f1e3;
+  margin: 0;
+  padding: 25px;
+  line-height: 1.6;
+}
+
+/* 2. Headings styled like classic sunburst gold/mahogany */
+h1, h2 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #5c2c16;
+  border-bottom: 2px solid #d49b35;
+  padding-bottom: 5px;
+}
+
+/* 3. Div 1: Dark fretboard header banner */
+.header-box {
+  background-color: #2c1e16;
+  color: #f7f1e3;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 5px solid #d49b35;
+}
+
+.header-box h1 {
+  color: #f0c05a;
+  border-bottom: none;
+  margin: 0;
+}
+
+/* 4. Div 2: Main content card (guitar hobby + resume) */
+.content-box {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  margin: 0 auto 20px auto;
+  max-width: 900px;
+  border-left: 6px solid #8b4513;
+  box-shadow: 0 4px 8px rgba(44, 30, 22, 0.12);
+}
+
+.content-box iframe {
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 0;
+}
+
+.guitar-photo {
+  display: block;
+  width: 100%;
+  max-width: 700px;
+  height: auto;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+
+/* 5. Div 3: Navigation / footer bar styled like guitar strings */
+.footer-box {
+  background-color: #3d2b1f;
+  color: #f7f1e3;
+  text-align: center;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 0.95em;
+}
+
+.footer-box a {
+  color: #f0c05a;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.footer-box a:hover {
+  text-decoration: underline;
+}
